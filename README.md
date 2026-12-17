@@ -10,6 +10,19 @@ The dashboard provides interactive filters and visualisations that allow users t
 
 **Dataset Period:** February 2010 – October 2012
 
+## 🖥️ Dashboard Preview
+
+### Dashboard Overview
+
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### Sales Analysis
+
+![Sales Analysis](screenshots/sales-analysis.png)
+
+### Business Insights
+
+![Business Insights](screenshots/business-insights.png)
 ## 🎯 Project Objectives
 
 - Analyse historical sales trends.
