@@ -2,6 +2,8 @@
 
 An interactive data analytics dashboard built using Python, Streamlit, Pandas, NumPy and Plotly to explore historical Walmart sales performance across stores, departments and time periods.
 
+🚀 **Live Dashboard:** [View Live Dashboard](https://walmart-historical-sales-analytics-9hogke9n2d6xb9cblikkwf.streamlit.app/)
+
 ## 📌 Project Overview
 
 This project focuses on analysing historical Walmart sales data to identify sales trends, compare store performance, understand department-level contributions and explore the relationship between store characteristics and sales.
